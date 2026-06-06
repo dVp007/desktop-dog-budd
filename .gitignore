@@ -1,0 +1,15 @@
+# Log files
+*.log
+
+# OS files
+.DS_Store
+
+# User configuration state
+pet_config.json
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
